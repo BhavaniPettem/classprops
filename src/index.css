@@ -1,0 +1,220 @@
+*{
+    padding:0px;
+    margin:0px;
+    box-sizing: border-box;
+}
+body{
+    padding: 20px;
+    background-color: orange;
+}
+.cardcontainer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap:20px;
+    padding: 10px;
+}
+#hotelcards {
+  width: 300px;
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  font-family: Arial, sans-serif;
+}
+
+#hotelcards:hover {
+  transform: scale(1.05);
+  box-shadow: 0 14px 35px rgba(0, 0, 0, 0.25);
+}
+
+/* Title */
+#hotelcards h1 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+/* Image */
+#hotelcards img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+/* Description */
+#hotelcards p {
+  font-size: 14px;
+  color: #555;
+  margin: 6px 0;
+}
+
+/* Location */
+#hotelcards span {
+  display: block;
+  font-size: 14px;
+  color: #777;
+  margin: 6px 0;
+}
+
+/* Price */
+#hotelcards strong {
+  display: block;
+  font-size: 16px;
+  color: #27ae60;
+  margin: 8px 0;
+}
+
+/* Rating */
+#hotelcards p span {
+  color: #f39c12;
+  font-weight: bold;
+}
+
+/* Amenities heading */
+#hotelcards strong:last-of-type {
+  color: #333;
+  margin-top: 10px;
+  text-transform: uppercase;
+  font-size: 14px;
+}
+
+/* Amenities list */
+#hotelcards ol {
+  padding-left: 20px;
+  margin-top: 6px;
+}
+
+#hotelcards li {
+  font-size: 13px;
+  color: #555;
+  margin-bottom: 4px;
+}
+
+#foodcards {
+  width: 300px;
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 16px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  cursor: pointer;
+  text-align: center;
+}
+
+/* Hover Effect */
+#foodcards:hover {
+  transform: scale(1.07) skewY(-1.5deg);
+  box-shadow: 0 22px 45px rgba(0, 0, 0, 0.3);
+}
+
+/* Image */
+#foodcards img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 14px;
+  margin-bottom: 12px;
+}
+
+/* Title */
+#foodcards h1 {
+  font-size: 20px;
+  margin: 6px 0;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Description */
+#foodcards p {
+  font-size: 14px;
+  color: #666;
+  margin: 6px 0;
+}
+
+/* Rating */
+#foodcards p span {
+  background: #48c479;
+  color: white;
+  padding: 3px 8px;
+  border-radius: 6px;
+  font-size: 13px;
+  margin-left: 4px;
+}
+
+/* Price */
+#foodcards strong {
+  display: block;
+  margin-top: 10px;
+  font-size: 18px;
+  color: #fc8019;
+  font-weight: bold;
+}
+
+/*productcards*/
+.productcards {
+  /* width: 260px; */
+  width:300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  background-color: #ffffff;
+  border-radius: 14px;
+  padding: 14px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+  font-family: "Segoe UI", Arial, sans-serif;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+/* Hover effect */
+.productcards:hover {
+  transform: translateY(-6px) scale(1.03);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.2);
+}
+
+/* Product image */
+.productcards img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  border-radius: 10px;
+  background-color: #f8f8f8;
+  padding: 10px;
+}
+
+/* Product title */
+.productcards h1 {
+  font-size: 18px;
+  margin: 10px 0 6px;
+  color: #222;
+}
+
+/* Description */
+.productcards p {
+  font-size: 14px;
+  color: #555;
+  margin: 4px 0;
+}
+
+/* Brand */
+.productcards p b {
+  color: #333;
+}
+
+/* Price highlight */
+.productcards p:last-child {
+  font-size: 16px;
+  color: #ff5722;
+}
+
+#email{
+  font-size: 45px;
+  color:white;
+  background-color: purple;
+
+}
